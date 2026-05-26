@@ -1,0 +1,4 @@
+git init:incialização do rastreio
+git add:adição a área de rastreio
+git status:
+git commit -m:salvar as alterações com mensagem
