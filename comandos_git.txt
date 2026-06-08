@@ -2,3 +2,13 @@ git init:incialização do rastreio
 git add:adição a área de rastreio
 git status:
 git commit -m:salvar as alterações com mensagem
+git log->wsualize o historico de commits
+git config--global user.name=altera o nome do usuário
+git config--global user.email=alteravo email do usuário
+git clone=Faz um clone do repositório local
+git branch=Visualiza as branch do repositório
+git branch nome-da-branch=altera o nome da branem
+git checkout=altera a branch ou volta versões do branche
+git pull=recebe as alterações do repositório remoto
+git push=enuia as alterações do repositório local
+git merge=usado para meclar branchs.
